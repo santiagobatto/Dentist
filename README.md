@@ -65,3 +65,7 @@ Sección `#coberturas` de `index.html`. Unimed, Jerárquicos Salud y Medifé fig
 - Confirmar IOSFA (reemplazado en 2026 por OSFA / OSFFESEG).
 - Matrícula profesional.
 - Reseñas restantes.
+
+## Ilustraciones de especialidades
+
+Las seis cards usan dibujos propios en `assets/img/tratamientos/*.svg`. Se regeneran con `python3 tools/generar-especialidades.py`.
