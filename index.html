@@ -6,27 +6,20 @@
   <meta name="description" content="Odontología Ocampo · Dra. Jesi Ocampo, especialista en Ortodoncia y Estética. Santa Rosa 922, Piso 9, Córdoba. Pedí tu turno al 0351 225-0862.">
   <meta name="theme-color" content="#E2849D">
   <title>Odontología Ocampo · Dra. Jesi Ocampo · Córdoba</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = { theme: { extend: { colors: { rosebrand: '#E2849D', blush: '#FAF0F2', mint: '#D8F3DC', mintaccent: '#A3E4D7', ink: '#343C3C', muted: '#667170' }, fontFamily: { sans: ['Inter', 'sans-serif'], display: ['DM Serif Display', 'Georgia', 'serif'] } } } };
-  </script>
+  <link rel="canonical" href="https://odontologiaocampo.com.ar/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:title" content="Odontología Ocampo · Dra. Jesi Ocampo · Córdoba">
+  <meta property="og:description" content="Odontología Ocampo · Dra. Jesi Ocampo, especialista en Ortodoncia y Estética. Santa Rosa 922, Piso 9, Córdoba. Pedí tu turno al 0351 225-0862.">
+  <meta property="og:url" content="https://odontologiaocampo.com.ar/">
+  <meta property="og:image" content="https://odontologiaocampo.com.ar/assets/img/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dentist", "name": "Odontología Ocampo", "url": "https://odontologiaocampo.com.ar/", "image": "https://odontologiaocampo.com.ar/assets/img/og.jpg", "telephone": "+54 351 225-0862", "address": {"@type": "PostalAddress", "streetAddress": "Santa Rosa 922, Piso 9", "addressLocality": "Córdoba", "postalCode": "X5000", "addressCountry": "AR"}, "geo": {"@type": "GeoCoordinates", "latitude": -31.4087941, "longitude": -64.1951954}, "hasMap": "https://www.google.com/maps/place/Odontolog%C3%ADa+Ocampo/@-31.4087941,-64.1951954,17z/", "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": "Monday", "opens": "09:00", "closes": "20:30"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday"], "opens": "09:00", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "08:30", "closes": "18:00"}], "sameAs": ["https://www.instagram.com/odontologiaocampo/", "https://www.facebook.com/326801464685154"]}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <style>
-    body { color: #343C3C; background: #fff; }
-    section[id] { scroll-margin-top: 100px; }
-    .wrap { width: min(1160px, calc(100% - 40px)); margin-inline: auto; }
-    .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: #965167; }
-    .button { display: inline-flex; justify-content: center; align-items: center; gap: 12px; padding: 14px 23px; border-radius: 7px; background: #E2849D; color: #302128; font-size: 13px; font-weight: 600; transition: background .2s, transform .2s; }
-    .button:hover { background: #e99ab0; transform: translateY(-2px); }
-    .icon { width: 28px; height: 28px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
-    a:focus-visible, button:focus-visible { outline: 3px solid #965167; outline-offset: 5px; }
-    .service { border: 1px solid #e8e8e5; border-radius: 12px; padding: 27px; background: white; }
-    .service p { margin-top: 10px; color: #667170; font-size: 14px; line-height: 1.8; }
-    .service h3 { font-weight: 600; margin-top: 20px; }
-    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto !important; } *, *::before, *::after { transition: none !important; } }
-  </style>
+  <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body class="font-sans antialiased">
   <a href="#contenido" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:bg-white focus:p-4">Saltar al contenido</a>
@@ -41,29 +34,28 @@
   <header class="fixed top-0 inset-x-0 z-40 border-b border-stone-100 bg-white/95 backdrop-blur">
     <nav class="wrap flex h-20 items-center justify-between gap-6" aria-label="Navegación principal">
       <a href="#inicio" class="flex items-center gap-3" aria-label="Odontología Ocampo, inicio"><svg class="icon text-rosebrand !h-10 !w-10" aria-hidden="true"><use href="#tooth"/></svg><span><span class="font-display text-3xl leading-none">Ocampo<span class="text-rosebrand">.</span></span><span class="block text-[9px] tracking-[.25em] uppercase mt-1">Odontología</span></span></a>
-      <div class="hidden lg:flex items-center gap-6 text-xs font-medium text-muted"><a href="#inicio" class="hover:text-ink">Inicio</a><a href="#especialidades" class="hover:text-ink">Especialidades</a><a href="#resultados" class="hover:text-ink">Antes y después</a><a href="#sobre-mi" class="hover:text-ink">Sobre mí</a><a href="#ubicacion" class="hover:text-ink">Ubicación</a></div>
+      <div class="hidden lg:flex items-center gap-4 xl:gap-6 text-xs font-medium text-muted"><a href="#inicio" class="hover:text-ink">Inicio</a><a href="#especialidades" class="hover:text-ink">Especialidades</a><a href="#resultados" class="hover:text-ink">Antes y después</a><a href="#opiniones" class="hover:text-ink">Opiniones</a><a href="#coberturas" class="hover:text-ink">Obras sociales</a><a href="#turnos" class="hover:text-ink">Turnos</a><a href="#contacto" class="hover:text-ink">Contacto</a></div>
       <a href="https://api.whatsapp.com/send/?phone=5493512250862&amp;text=Hola%2C%20quisiera%20consultar%20por%20un%20turno&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener noreferrer" data-whatsapp class="button hidden sm:inline-flex">Pedir turno <span aria-hidden="true">↗</span></a>
       <button id="menu-toggle" type="button" class="lg:hidden p-3 border rounded-md text-sm" aria-expanded="false" aria-controls="mobile-menu">Menú <span aria-hidden="true">☰</span></button>
     </nav>
-    <nav id="mobile-menu" aria-label="Navegación móvil" class="hidden lg:hidden border-t bg-white px-6 py-5 space-y-4 text-sm"><a class="block" href="#inicio">Inicio</a><a class="block" href="#especialidades">Especialidades</a><a class="block" href="#resultados">Antes y después</a><a class="block" href="#sobre-mi">Sobre mí</a><a class="block" href="#ubicacion">Ubicación</a><a href="https://api.whatsapp.com/send/?phone=5493512250862&amp;text=Hola%2C%20quisiera%20consultar%20por%20un%20turno&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener noreferrer" data-whatsapp class="button">Pedir turno</a></nav>
+    <nav id="mobile-menu" aria-label="Navegación móvil" class="hidden lg:hidden border-t bg-white px-6 py-5 space-y-4 text-sm"><a class="block" href="#inicio">Inicio</a><a class="block" href="#especialidades">Especialidades</a><a class="block" href="#resultados">Antes y después</a><a class="block" href="#opiniones">Opiniones</a><a class="block" href="#coberturas">Obras sociales</a><a class="block" href="#turnos">Turnos</a><a class="block" href="#contacto">Contacto</a><a href="https://api.whatsapp.com/send/?phone=5493512250862&amp;text=Hola%2C%20quisiera%20consultar%20por%20un%20turno&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener noreferrer" data-whatsapp class="button">Pedir turno</a></nav>
   </header>
 
   <main id="contenido">
-    <section id="inicio" class="pt-32 pb-16 lg:pt-40 lg:pb-24 bg-[#FBFAF8] overflow-hidden">
-      <div class="wrap grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+    <section id="inicio" class="pt-24 pb-16 lg:pt-40 lg:pb-24 bg-[#FBFAF8] overflow-hidden">
+      <div class="wrap grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-20 items-center">
         <div>
           <p class="eyebrow flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-rosebrand"></span> Odontología integral en Córdoba</p>
           <h1 class="font-display text-5xl sm:text-6xl lg:text-[70px] leading-[1.08] mt-6">Tu sonrisa,<br>en buenas <span class="italic text-[#AE6278]">manos.</span></h1>
           <p class="mt-6 text-muted leading-relaxed max-w-md">Soy la Dra. Jesi Ocampo, especialista en Ortodoncia y Estética. Te acompaño con una atención cercana y tratamientos a tu medida para cuidar tu salud bucal.</p>
-          <p class="inline-flex mt-5 rounded-full bg-mint px-4 py-2 text-xs text-ink">Dra. Jesi Ocampo · Ortodoncia y Estética</p>
+          <p class="flex w-fit mt-5 rounded-full bg-mint px-4 py-2 text-xs text-ink">Dra. Jesi Ocampo · Ortodoncia y Estética</p>
           <a href="https://api.whatsapp.com/send/?phone=5493512250862&amp;text=Hola%2C%20quisiera%20consultar%20por%20un%20turno&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener noreferrer" data-whatsapp class="button mt-8"><svg class="icon !w-5 !h-5" aria-hidden="true"><use href="#wa"/></svg>Agendá tu consulta<span aria-hidden="true">↗</span></a>
           <p class="text-xs text-muted mt-4">El primer paso hacia una sonrisa saludable.</p>
           <div class="mt-10 pt-6 border-t border-stone-200 flex flex-wrap gap-6 text-xs text-muted"><span>✓ Atención personalizada</span><span>✓ Salud y estética en equilibrio</span></div>
         </div>
-        <div class="relative pb-6">
-          <!-- Recurso proporcionado por el consultorio. Ruta local futura: assets/img/consultorio/hero.jpg -->
-          <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk3qsy64RTn3hmcw3H2qwrxIY3GxtwV9f_jOwN8w7l0CN6mD3x7qlkHA9tBTjztFHcxW6JpS3AOl8ea6r616z4aPgTp4O5JELWveqCcyBBG7orqcTBX_YhuYS-BNxT0KwojwaaqG1Ca4wqf=w800-h1000-k-no" alt="Dra. Jesi Ocampo, especialista en Ortodoncia y Estética" width="800" height="1000" fetchpriority="high" class="w-full h-[390px] sm:h-[500px] object-cover object-top rounded-t-[140px] rounded-b-2xl bg-mint">
-          <div class="absolute bottom-0 left-3 sm:-left-7 bg-white shadow-lg shadow-stone-200/50 rounded-xl px-6 py-5 flex items-center gap-4"><span class="p-3 bg-mint rounded-full text-ink"><svg class="icon" aria-hidden="true"><use href="#heart"/></svg></span><div><p class="font-display text-xl">Más que una sonrisa</p><p class="text-xs text-muted mt-1">Bienestar, confianza y cuidado.</p></div></div>
+        <div class="relative pb-6 order-first lg:order-last">
+          <img src="assets/img/consultorio/hero.jpg" alt="Dra. Jesi Ocampo sentada en su consultorio, con vista a la ciudad" width="976" height="1008" fetchpriority="high" class="w-full h-[340px] sm:h-[440px] lg:h-[560px] object-cover object-[60%_35%] rounded-t-[140px] rounded-b-2xl bg-mint">
+          <div class="absolute bottom-0 left-3 sm:-left-7 bg-white shadow-lg shadow-stone-200/50 rounded-xl px-6 py-5 hidden sm:flex items-center gap-4"><span class="p-3 bg-mint rounded-full text-ink"><svg class="icon" aria-hidden="true"><use href="#heart"/></svg></span><div><p class="font-display text-xl">Más que una sonrisa</p><p class="text-xs text-muted mt-1">Bienestar, confianza y cuidado.</p></div></div>
         </div>
       </div>
     </section>
@@ -82,16 +74,16 @@
       </div></div>
     </section>
 
-    <section id="resultados" class="bg-[#FBFAF8] py-20"><div class="wrap"><div class="flex flex-col md:flex-row md:items-end justify-between gap-6"><div><p class="eyebrow">Antes y después</p><h2 class="font-display text-4xl md:text-5xl mt-4">Pequeños cambios.<br>Grandes sonrisas.</h2></div><p class="text-sm text-muted max-w-sm leading-relaxed">Cada sonrisa tiene su proceso. Este espacio está preparado para compartir casos clínicos con autorización de sus pacientes.</p></div>
-      <p class="mt-8 mb-6 text-xs text-[#965167] bg-blush border border-[#EAC4D0] rounded-lg p-4">Los resultados de cada tratamiento pueden variar. Las tarjetas marcadas como DEMO siguen siendo espacios ilustrativos hasta incorporar casos autorizados.</p>
+    <section id="resultados" class="bg-[#FBFAF8] py-20"><div class="wrap"><div class="flex flex-col md:flex-row md:items-end justify-between gap-6"><div><p class="eyebrow">Antes y después</p><h2 class="font-display text-4xl md:text-5xl mt-4">Pequeños cambios.<br>Grandes sonrisas.</h2></div><p class="text-sm text-muted max-w-sm leading-relaxed">Cada sonrisa tiene su proceso. Los casos fotográficos se publican con autorización de sus pacientes.</p></div>
+      <p class="mt-8 mb-6 text-xs text-[#965167] bg-blush border border-[#EAC4D0] rounded-lg p-4">Los resultados de cada tratamiento pueden variar. Las imágenes marcadas como ILUSTRACIÓN son dibujos de referencia, no casos de pacientes.</p>
       <div class="grid md:grid-cols-3 gap-6">
-        <article class="rounded-xl overflow-hidden bg-white border border-stone-200"><div class="grid grid-cols-2 gap-1 relative"><!-- Imágenes finales: assets/img/antes-despues/alineacion-antes.jpg y assets/img/antes-despues/alineacion-despues.jpg. Reemplazar ambas imágenes ilustrativas por un caso real autorizado. --><img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=400&q=80" alt="Referencia odontológica; espacio para el antes de alineación" loading="lazy" class="h-44 w-full object-cover"><img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=400&q=80" alt="Referencia odontológica; espacio para el después de alineación" loading="lazy" class="h-44 w-full object-cover"><span class="absolute bottom-3 left-3 bg-white/95 rounded px-2 py-1 text-[10px]">ANTES · DEMO</span><span class="absolute bottom-3 right-3 bg-white/95 rounded px-2 py-1 text-[10px]">DESPUÉS · DEMO</span></div><div class="p-6"><h3 class="font-semibold">Alineación dental</h3><p class="text-xs text-muted mt-2">Espacio reservado para caso de ortodoncia.</p></div></article>
+        <article class="rounded-xl overflow-hidden bg-white border border-stone-200"><div class="grid grid-cols-2 gap-1 relative"><img src="assets/img/antes-despues/alineacion-antes.svg" alt="Ilustración de alineación dental: antes" width="400" height="400" loading="lazy" class="h-44 w-full object-cover"><img src="assets/img/antes-despues/alineacion-despues.svg" alt="Ilustración de alineación dental: después" width="400" height="400" loading="lazy" class="h-44 w-full object-cover"><span class="absolute bottom-3 left-3 bg-white/95 rounded px-2 py-1 text-[10px]">ANTES · ILUSTRACIÓN</span><span class="absolute bottom-3 right-3 bg-white/95 rounded px-2 py-1 text-[10px]">DESPUÉS · ILUSTRACIÓN</span></div><div class="p-6"><h3 class="font-semibold">Alineación dental</h3><p class="text-xs text-muted mt-2">Ilustración orientativa de un tratamiento de ortodoncia.</p></div></article>
         <article class="rounded-xl overflow-hidden bg-white border border-stone-200"><div class="grid grid-cols-2 gap-1 relative"><img src="assets/img/antes-despues/blanqueamiento-antes.jpeg" alt="Antes de tratamiento de blanqueamiento dental" width="1600" height="1200" loading="lazy" class="h-44 w-full object-cover"><img src="assets/img/antes-despues/blanqueamiento-despues.jpeg" alt="Después de tratamiento de blanqueamiento dental" width="1600" height="1200" loading="lazy" class="h-44 w-full object-cover"><span class="absolute bottom-3 left-3 bg-white/95 rounded px-2 py-1 text-[10px]">ANTES</span><span class="absolute bottom-3 right-3 bg-white/95 rounded px-2 py-1 text-[10px]">DESPUÉS</span></div><div class="p-6"><h3 class="font-semibold">Blanqueamiento</h3><p class="text-xs text-muted mt-2">Caso de estética dental con imágenes del proceso.</p></div></article>
-        <article class="rounded-xl overflow-hidden bg-white border border-stone-200"><div class="grid grid-cols-2 gap-1 relative"><!-- Imágenes finales: assets/img/antes-despues/protesis-antes.jpg y assets/img/antes-despues/protesis-despues.jpg --><img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=400&q=80" alt="Consultorio ilustrativo; espacio para el antes de prótesis" loading="lazy" class="h-44 w-full object-cover"><img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=400&q=80" alt="Consultorio ilustrativo; espacio para el después de prótesis" loading="lazy" class="h-44 w-full object-cover"><span class="absolute bottom-3 left-3 bg-white/95 rounded px-2 py-1 text-[10px]">ANTES · DEMO</span><span class="absolute bottom-3 right-3 bg-white/95 rounded px-2 py-1 text-[10px]">DESPUÉS · DEMO</span></div><div class="p-6"><h3 class="font-semibold">Rehabilitación con prótesis</h3><p class="text-xs text-muted mt-2">Espacio reservado para caso de rehabilitación.</p></div></article>
+        <article class="rounded-xl overflow-hidden bg-white border border-stone-200"><div class="grid grid-cols-2 gap-1 relative"><img src="assets/img/antes-despues/protesis-antes.svg" alt="Ilustración de rehabilitación con prótesis: antes" width="400" height="400" loading="lazy" class="h-44 w-full object-cover"><img src="assets/img/antes-despues/protesis-despues.svg" alt="Ilustración de rehabilitación con prótesis: después" width="400" height="400" loading="lazy" class="h-44 w-full object-cover"><span class="absolute bottom-3 left-3 bg-white/95 rounded px-2 py-1 text-[10px]">ANTES · ILUSTRACIÓN</span><span class="absolute bottom-3 right-3 bg-white/95 rounded px-2 py-1 text-[10px]">DESPUÉS · ILUSTRACIÓN</span></div><div class="p-6"><h3 class="font-semibold">Rehabilitación con prótesis</h3><p class="text-xs text-muted mt-2">Ilustración orientativa de una rehabilitación.</p></div></article>
       </div></div></section>
 
-    <section id="sobre-mi" class="py-20 lg:py-24"><div class="wrap grid md:grid-cols-2 gap-12 lg:gap-20 items-center"><div class="relative"><!-- Ruta local futura: assets/img/consultorio/profesional.jpg -->
-      <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn5ggcaCV4YWPq7y-uCLh9iBQ6_glWOIxkimp1DCcBR0A-rOgQr3eRS6denrmb8w0kpu9anGyZWUuDhqMa9vKNaksAYssHlTSpfU_6FzZ49Op-w7EC1-VZYD1XLEQDWbJ2jbNPKGzqsqag=w800-h1000-k-no" alt="Dra. Jesi Ocampo en su práctica profesional" loading="lazy" width="800" height="1000" class="w-full h-[460px] object-cover object-top rounded-t-[100px] rounded-b-xl bg-mint"><span class="absolute bottom-4 left-4 bg-mint px-3 py-2 rounded text-xs">Dra. Jesi Ocampo</span></div><div><p class="eyebrow">Sobre mí · Nuestra filosofía</p><h2 class="font-display text-4xl md:text-5xl mt-4 leading-tight">Primero vos.<br>Después, tu tratamiento.</h2><p class="text-muted mt-6 leading-relaxed">Creemos en una odontología que escucha. En explicar cada paso, resolver tus dudas y acompañarte para que te sientas en confianza desde la primera consulta.</p><p class="mt-4 text-sm text-muted border-l-2 border-mintaccent pl-4">Soy Jesi Ocampo, especialista en Ortodoncia y Estética. Te espero en Santa Rosa 922, Piso 9, para encontrar juntas y juntos el tratamiento indicado para tu sonrisa.</p><h3 class="font-semibold mt-8 mb-5">¿Por qué elegirnos?</h3><div class="space-y-5"><div class="flex gap-4"><svg class="icon text-[#AE6278] shrink-0" aria-hidden="true"><use href="#heart"/></svg><div><h4 class="text-sm font-semibold">Atención personalizada</h4><p class="text-sm text-muted mt-1">Tiempo para escucharte y un plan pensado para vos.</p></div></div><div class="flex gap-4"><svg class="icon text-[#AE6278] shrink-0" aria-hidden="true"><use href="#spark"/></svg><div><h4 class="text-sm font-semibold">Tecnología con propósito</h4><p class="text-sm text-muted mt-1">Opciones de diagnóstico y tratamiento según cada necesidad.</p></div></div><div class="flex gap-4"><svg class="icon text-[#AE6278] shrink-0" aria-hidden="true"><use href="#check"/></svg><div><h4 class="text-sm font-semibold">Seguimiento continuo</h4><p class="text-sm text-muted mt-1">Te acompañamos durante el proceso y en tus controles.</p></div></div></div></div></div></section>
+    <section id="sobre-mi" class="py-20 lg:py-24"><div class="wrap grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-20 items-center"><div class="relative">
+      <img src="assets/img/consultorio/profesional.jpg" alt="Dra. Jesi Ocampo atendiendo a un paciente" loading="lazy" width="820" height="1160" class="w-full h-[460px] object-cover object-[center_60%] rounded-t-[100px] rounded-b-xl bg-mint"><span class="absolute bottom-4 left-4 bg-mint px-3 py-2 rounded text-xs">Dra. Jesi Ocampo</span></div><div><p class="eyebrow">Sobre mí · Nuestra filosofía</p><h2 class="font-display text-4xl md:text-5xl mt-4 leading-tight">Primero vos.<br>Después, tu tratamiento.</h2><p class="text-muted mt-6 leading-relaxed">Creemos en una odontología que escucha. En explicar cada paso, resolver tus dudas y acompañarte para que te sientas en confianza desde la primera consulta.</p><p class="mt-4 text-sm text-muted border-l-2 border-mintaccent pl-4">Soy Jesi Ocampo, especialista en Ortodoncia y Estética. Te espero en Santa Rosa 922, Piso 9, para encontrar juntas y juntos el tratamiento indicado para tu sonrisa.</p><h3 class="font-semibold mt-8 mb-5">¿Por qué elegirnos?</h3><div class="space-y-5"><div class="flex gap-4"><svg class="icon text-[#AE6278] shrink-0" aria-hidden="true"><use href="#heart"/></svg><div><h4 class="text-sm font-semibold">Atención personalizada</h4><p class="text-sm text-muted mt-1">Tiempo para escucharte y un plan pensado para vos.</p></div></div><div class="flex gap-4"><svg class="icon text-[#AE6278] shrink-0" aria-hidden="true"><use href="#spark"/></svg><div><h4 class="text-sm font-semibold">Tecnología con propósito</h4><p class="text-sm text-muted mt-1">Opciones de diagnóstico y tratamiento según cada necesidad.</p></div></div><div class="flex gap-4"><svg class="icon text-[#AE6278] shrink-0" aria-hidden="true"><use href="#check"/></svg><div><h4 class="text-sm font-semibold">Seguimiento continuo</h4><p class="text-sm text-muted mt-1">Te acompañamos durante el proceso y en tus controles.</p></div></div></div></div></div></section>
 
     <section id="consultorio" class="bg-[#FBFAF8] py-20" aria-labelledby="consultorio-title">
       <div class="wrap">
@@ -100,105 +92,118 @@
         <p class="text-muted mt-5">Conocé nuestro consultorio en Santa Rosa 922, Piso 9, Córdoba.</p>
         <div class="grid md:grid-cols-2 gap-6 mt-10">
           <figure class="rounded-xl overflow-hidden bg-white border border-stone-200">
-            <!-- Ruta local futura: assets/img/consultorio/consultorio-1.jpg -->
-            <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QRIHQHO4wBOwHDON44JrwuSZ35T4yAel4gRY4UR70deKrqOW_tQETmcjLEU4JsgRJddpxwuv0XNq30CblJh94jtlp3cFIMT7ozkmhJiprdAzdlfj8syid5SdM4116VUgRRxXESsQ=w1000-h600-k-no" alt="Instalaciones de Odontología Ocampo en Córdoba" width="1000" height="600" loading="lazy" class="w-full aspect-[5/3] object-cover bg-mint">
-            <figcaption class="p-5 text-sm">Nuestro consultorio</figcaption>
+            <img src="assets/img/consultorio/consultorio-1.jpg" alt="Ilustración de un sillón odontológico junto a un ventanal con vista a la ciudad" width="1000" height="600" loading="lazy" class="w-full aspect-[5/3] object-cover bg-mint">
+            <figcaption class="p-5 text-sm">Nuestro consultorio · Ilustración</figcaption>
           </figure>
           <figure class="rounded-xl overflow-hidden bg-white border border-stone-200">
-            <!-- Ruta local futura: assets/img/consultorio/consultorio-2.jpg -->
-            <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlS2iqnCpY8ySpULzd7jLQI1NraYBVIe2YpaWlw5oZtZu9Ss6Cf4r-a9nGfVFjoiAlUfmChWZLXw-n_nY6uvQT56Nq4wc3L8pGOiqkl3yERz7TESqUgjiBySkFbqd2vqxjEuw-l=w1000-h600-k-no" alt="Otra vista de las instalaciones de Odontología Ocampo" width="1000" height="600" loading="lazy" class="w-full aspect-[5/3] object-cover bg-mint">
-            <figcaption class="p-5 text-sm">Un entorno dedicado a tu salud bucal</figcaption>
+            <img src="assets/img/consultorio/consultorio-2.jpg" alt="Ilustración de una mesa de trabajo del consultorio junto al ventanal" width="1000" height="600" loading="lazy" class="w-full aspect-[5/3] object-cover bg-mint">
+            <figcaption class="p-5 text-sm">Un entorno dedicado a tu salud bucal · Ilustración</figcaption>
           </figure>
         </div>
-        <div class="mt-8 grid sm:grid-cols-[180px_1fr] items-center gap-6 rounded-xl bg-mint p-6">
-          <!-- Ruta local futura: assets/img/tratamientos/jesi-ocampo.jpg -->
-          <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnC0z5tPF6FgBSI1KFdEyY4X5sLTiNe5Heafn9k8c5FyqFXPGREtebeLyjridpQWeh9gGXM_X6MewSqi69DWbvuYmuJ6dCdw8rpc5ck2pqFotJEEFvlXUnQuvcmZI6n8vYfx7j4aV0nt2pc=w800-h1000-k-no" alt="Dra. Jesi Ocampo, profesional de Odontología Ocampo" width="800" height="1000" loading="lazy" class="w-full max-w-[240px] sm:max-w-none aspect-[4/5] object-cover object-top rounded-lg">
-          <div><h3 class="font-display text-3xl">Atención cercana, en cada consulta.</h3><p class="text-sm text-muted mt-3 leading-relaxed">Ortodoncia y estética con la Dra. Jesi Ocampo. Un plan personalizado empieza por escucharte y evaluar tu salud bucal.</p><a href="#ubicacion" class="inline-block mt-5 text-sm font-semibold underline underline-offset-4">Conocé nuestros horarios y ubicación ↗</a></div>
+        <div class="mt-8 grid sm:grid-cols-[240px_1fr] items-center gap-6 rounded-xl bg-mint p-6">
+          <img src="assets/img/tratamientos/jesi-ocampo.jpg" alt="Dra. Jesi Ocampo recibiendo a una paciente" width="900" height="880" loading="lazy" class="w-full max-w-[280px] sm:max-w-none aspect-[4/5] object-cover object-[20%_center] rounded-lg">
+          <div><h3 class="font-display text-3xl">Atención cercana, en cada consulta.</h3><p class="text-sm text-ink mt-3 leading-relaxed">Ortodoncia y estética con la Dra. Jesi Ocampo. Un plan personalizado empieza por escucharte y evaluar tu salud bucal.</p><a href="#turnos" class="inline-block mt-5 text-sm font-semibold underline underline-offset-4">Conocé nuestros horarios y ubicación ↗</a></div>
         </div>
       </div>
     </section>
 
-    <section class="bg-blush py-20" aria-labelledby="testimonios-title">
+    <section id="opiniones" class="bg-blush py-20" aria-labelledby="testimonios-title">
       <div class="wrap">
         <div class="text-center max-w-3xl mx-auto">
           <p class="eyebrow">Experiencias de pacientes</p>
           <h2 id="testimonios-title" class="font-display text-4xl md:text-5xl mt-4">La confianza se construye sonriendo.</h2>
           <p class="text-sm text-muted mt-5 leading-relaxed">Conocé las experiencias que nuestros pacientes comparten en Google Maps.</p>
         </div>
-        <!-- Reseñas proporcionadas en resenas.md. No se informaron fechas ni enlaces individuales; no se afirma verificación independiente. -->
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-10">
-          <figure class="min-w-0 rounded-xl border border-[#EAC4D0] bg-white p-6 shadow-sm">
-            <div class="flex flex-wrap items-center justify-between gap-3">
-              <span class="text-amber-500 text-lg tracking-wider" role="img" aria-label="5 de 5 estrellas">★★★★★</span>
-              <span class="rounded-full bg-mint px-3 py-1 text-[11px] font-semibold">Google Review</span>
-            </div>
-            <figcaption class="mt-5 font-semibold">Carla Ramirez</figcaption>
-            <blockquote class="mt-4 text-sm text-muted leading-relaxed break-words"><p>“Me coloque la ortodoncia con la Dra Jesi y lo que puedo decir es que es espectacular, muy prolija, profesional, buena onda y muy empática. Me hizo un excelente trabajo, cero dolor y la colocación fue perfecta. Sin duda atenderme con ella fue una de las mejores decisiones que he tomado. Gracias Doc por devolverme la confianza 🤍🤍…”</p></blockquote>
-          </figure>
-          <figure class="min-w-0 rounded-xl border border-[#EAC4D0] bg-white p-6 shadow-sm">
-            <div class="flex flex-wrap items-center justify-between gap-3">
-              <span class="text-amber-500 text-lg tracking-wider" role="img" aria-label="5 de 5 estrellas">★★★★★</span>
-              <span class="rounded-full bg-mint px-3 py-1 text-[11px] font-semibold">Google Review</span>
-            </div>
-            <figcaption class="mt-5 font-semibold">Fatima Lopez</figcaption>
-            <blockquote class="mt-4 text-sm text-muted leading-relaxed break-words"><p>“Pao desde el primer día me generó confianza por su gran profesionalismo, cualquier duda que tuve fue atenta en responderla, ya sea por wspp o en persona. Valoro mucho que le interesa realmente que uno se vaya feliz y de la mejor manera resuelto, también recomienda de lo que ella considera mejor a futuro.Ahora mismo ya me hizo entrega de la placa para bruxismo y quedó genial.”</p></blockquote>
-          </figure>
-          <figure class="min-w-0 rounded-xl border border-[#EAC4D0] bg-white p-6 shadow-sm">
-            <div class="flex flex-wrap items-center justify-between gap-3">
-              <span class="text-amber-500 text-lg tracking-wider" role="img" aria-label="5 de 5 estrellas">★★★★★</span>
-              <span class="rounded-full bg-mint px-3 py-1 text-[11px] font-semibold">Google Review</span>
-            </div>
-            <figcaption class="mt-5 font-semibold">Ryuuma</figcaption>
-            <blockquote class="mt-4 text-sm text-muted leading-relaxed break-words"><p>“La mejor de todas! Jessi ha sido mi odontologa por mas de un año mientras realizamos un tratamiento de ortodoncia, lo que cambió mi sonrisa no se dan idea lo feliz que me pone! El resultado va a quedar perfecto! Jessi es una exelente profesional, atenta, detallista, amorosa! Te da confianza si te da miedo realizar una consulta y siempre te hace sentir bienvenido, si tenes un problema podes siempre charlarlo con ella y buscar una solución. Si estas buscando una odontóloga de confianza que siempre esté alli para vos, Jessi sin duda es la mejor ❤️”</p></blockquote>
-          </figure>
-          <figure class="min-w-0 rounded-xl border border-[#EAC4D0] bg-white p-6 shadow-sm">
-            <div class="flex flex-wrap items-center justify-between gap-3">
-              <span class="text-amber-500 text-lg tracking-wider" role="img" aria-label="5 de 5 estrellas">★★★★★</span>
-              <span class="rounded-full bg-mint px-3 py-1 text-[11px] font-semibold">Google Review</span>
-            </div>
-            <figcaption class="mt-5 font-semibold">Augusto Crivelli</figcaption>
-            <blockquote class="mt-4 text-sm text-muted leading-relaxed break-words"><p>“Acabo de salir de hacerme un tratamiento de blanqueamiento con la doctora. Muy recomendable y más que superadas las expectativas del resultado. Muchas gracias!!! Buena atención y comodidad al paciente como prioridades.”</p></blockquote>
-          </figure>
-          <figure class="min-w-0 rounded-xl border border-[#EAC4D0] bg-white p-6 shadow-sm">
-            <div class="flex flex-wrap items-center justify-between gap-3">
-              <span class="text-amber-500 text-lg tracking-wider" role="img" aria-label="5 de 5 estrellas">★★★★★</span>
-              <span class="rounded-full bg-mint px-3 py-1 text-[11px] font-semibold">Google Review</span>
-            </div>
-            <figcaption class="mt-5 font-semibold">Carolina Teverovsky</figcaption>
-            <blockquote class="mt-4 text-sm text-muted leading-relaxed break-words"><p>“El consultorio es pulcro y con una vista increíble, la Dra Jesica es muy amable y delicada, no me dolió nada! Gracias”</p></blockquote>
-          </figure>
+        <div class="mt-8 flex flex-col items-center gap-1" aria-label="Resumen de opiniones en Google">
+          <p class="font-display text-5xl"><span id="resenas-promedio">5,0</span></p>
+          <p class="text-amber-500 text-2xl tracking-wider" aria-hidden="true">★★★★★</p>
+          <p class="text-sm text-muted"><span id="resenas-total">69</span> opiniones en <strong class="text-ink">Google</strong></p>
+          <p class="text-xs text-muted">Dato al <span id="resenas-fecha">25 de diciembre de 2026</span></p>
         </div>
+        <div id="resenas-lista" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-10 items-start"></div>
+        <noscript><p class="text-center text-sm mt-6">Las opiniones se pueden leer en la ficha de Google Maps.</p></noscript>
+        <div class="mt-8 text-center"><p id="resenas-estado" class="text-xs text-muted" role="status"></p><button id="resenas-mas" type="button" class="button mt-4" hidden>Ver más opiniones</button></div>
         <div class="mt-10 text-center">
           <a href="https://www.google.com/maps/place/Odontolog%C3%ADa+Ocampo/@-31.4087941,-64.1951954,17z/data=!4m6!3m5!1s0x943299449c4588cd:0x8edc3f30c8083776!8m2!3d-31.4087941!4d-64.1951954!16s%2Fg%2F11hsrt3hc0?entry=ttu&amp;g_ep=EgoyMDI2MTAwNy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 rounded-lg border border-[#965167] bg-white px-6 py-3 text-sm font-semibold text-[#965167] hover:bg-blush transition-colors">Ver todas las reseñas en Google Maps <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
 
-    <section id="ubicacion" class="py-20 lg:py-24">
-      <div class="wrap grid lg:grid-cols-2 gap-12 lg:gap-20">
-        <div>
-          <p class="eyebrow">Estamos cerca</p>
-          <h2 class="font-display text-4xl md:text-5xl mt-4">Tu próxima sonrisa<br>empieza acá.</h2>
-          <p class="text-muted mt-5 leading-relaxed">Escribinos para coordinar tu primera consulta. Vamos a encontrar el mejor momento para vos.</p>
-          <dl class="mt-8 space-y-5 text-sm">
-            <div><dt class="font-semibold">Consultorio</dt><dd class="text-muted mt-1"><address class="not-italic">Santa Rosa 922, Piso 9, X5000 Córdoba.</address></dd></div>
-            <div><dt class="font-semibold">Horarios de atención</dt><dd class="text-muted mt-2 space-y-2"><p>Lunes: 09:00 a 20:30 hs.</p><p>Martes a jueves: 09:00 a 18:00 hs.</p><p>Viernes: 08:30 a 18:00 hs.</p><p class="inline-block rounded-full bg-mint px-3 py-1 text-xs text-ink">Atención con turno previo</p></dd></div>
-            <div><dt class="font-semibold">Teléfono</dt><dd id="contact-details" class="text-muted mt-1"><a href="tel:+543512250862" class="underline underline-offset-4">0351 225-0862</a></dd></div>
-          </dl>
-          <a href="https://api.whatsapp.com/send/?phone=5493512250862&amp;text=Hola%2C%20quisiera%20consultar%20por%20un%20turno&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener noreferrer" data-whatsapp class="button mt-8"><svg class="icon !w-5 !h-5" aria-hidden="true"><use href="#wa"/></svg>Pedir turno por WhatsApp ↗</a>
-          <p id="contact-status" class="text-xs text-[#965167] mt-4 leading-relaxed">Se abrirá WhatsApp para consultar disponibilidad y coordinar tu turno.</p>
+    <section id="coberturas" class="bg-[#FBFAF8] py-20" aria-labelledby="coberturas-title">
+      <div class="wrap">
+        <div class="text-center max-w-2xl mx-auto">
+          <p class="eyebrow">Coberturas</p>
+          <h2 id="coberturas-title" class="font-display text-4xl md:text-5xl mt-4">Obras sociales y prepagas.</h2>
+          <p class="text-muted mt-5 leading-relaxed">Estas son las coberturas con las que trabaja el consultorio. Antes de tu turno, confirmanos tu plan.</p>
         </div>
-        <div class="rounded-2xl border border-stone-200 overflow-hidden bg-[#FBFAF8]">
+        <!-- Pendiente de confirmar: IOSFA (reemplazado en 2026 por OSFA / OSFFESEG). -->
+        <ul class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 mt-12">
+          <li class="h-[104px] flex items-center justify-center rounded-xl border border-stone-200 bg-white p-2 text-center font-semibold"><img src="assets/img/coberturas/osep.jpg" alt="OSEP" width="400" height="160" loading="lazy" class="h-full w-full object-contain rounded-lg"></li>
+          <li class="h-[104px] flex items-center justify-center rounded-xl border border-stone-200 bg-white p-2 text-center font-semibold"><img src="assets/img/coberturas/sancor-salud.jpg" alt="Sancor Salud" width="400" height="160" loading="lazy" class="h-full w-full object-contain rounded-lg"></li>
+          <li class="h-[104px] flex items-center justify-center rounded-xl border border-stone-200 bg-white p-2 text-center font-semibold"><img src="assets/img/coberturas/swiss-medical.jpg" alt="Swiss Medical" width="400" height="160" loading="lazy" class="h-full w-full object-contain rounded-lg"></li>
+          <li class="h-[104px] flex items-center justify-center rounded-xl border border-stone-200 bg-white p-2 text-center font-semibold"><img src="assets/img/coberturas/galeno.jpg" alt="Galeno" width="400" height="160" loading="lazy" class="h-full w-full object-contain rounded-lg"></li>
+          <li class="h-[104px] flex items-center justify-center rounded-xl border border-stone-200 bg-white p-2 text-center font-semibold"><img src="assets/img/coberturas/nobis.jpg" alt="Nobis" width="400" height="160" loading="lazy" class="h-full w-full object-contain rounded-lg"></li>
+          <li class="h-[104px] flex items-center justify-center rounded-xl border border-stone-200 bg-white p-2 text-center font-semibold"><img src="assets/img/coberturas/omint.jpg" alt="Omint" width="400" height="160" loading="lazy" class="h-full w-full object-contain rounded-lg"></li>
+          <li class="h-[104px] flex items-center justify-center rounded-xl border border-stone-200 bg-white p-2 text-center font-semibold"><img src="assets/img/coberturas/prevencion-salud.jpg" alt="Prevención Salud" width="400" height="160" loading="lazy" class="h-full w-full object-contain rounded-lg"></li>
+          <li class="h-[104px] flex items-center justify-center rounded-xl border border-stone-200 bg-white p-2 text-center font-semibold"><img src="assets/img/coberturas/osseg.jpg" alt="OSSEG" width="400" height="160" loading="lazy" class="h-full w-full object-contain rounded-lg"></li>
+          <li class="h-[104px] flex items-center justify-center rounded-xl border border-stone-200 bg-white p-2 text-center font-semibold"><img src="assets/img/coberturas/medicus.jpg" alt="Medicus" width="400" height="160" loading="lazy" class="h-full w-full object-contain rounded-lg"></li>
+          <li class="h-[104px] flex items-center justify-center rounded-xl border border-stone-200 bg-white p-2 text-center font-semibold">Unimed</li>
+          <li class="h-[104px] flex items-center justify-center rounded-xl border border-stone-200 bg-white p-2 text-center font-semibold">Jerárquicos Salud</li>
+          <li class="h-[104px] flex items-center justify-center rounded-xl border border-stone-200 bg-white p-2 text-center font-semibold">Medifé</li>
+        </ul>
+        <p class="text-center mt-10"><a href="https://api.whatsapp.com/send/?phone=5493512250862&amp;text=Hola%2C%20quisiera%20consultar%20por%20un%20turno&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener noreferrer" data-whatsapp class="button">Consultar mi cobertura <span aria-hidden="true">↗</span></a></p>
+      </div>
+    </section>
+
+    <section id="turnos" class="py-20 lg:py-24" aria-labelledby="turnos-title">
+      <div class="wrap grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+        <div>
+          <p class="eyebrow">Turnos</p>
+          <h2 id="turnos-title" class="font-display text-4xl md:text-5xl mt-4">Tu próxima sonrisa<br>empieza acá.</h2>
+          <p class="text-muted mt-5 leading-relaxed">Escribinos para coordinar tu consulta. Vamos a encontrar el mejor momento para vos.</p>
+          <div class="mt-8 flex flex-wrap items-center gap-4">
+            <a href="https://api.whatsapp.com/send/?phone=5493512250862&amp;text=Hola%2C%20quisiera%20consultar%20por%20un%20turno&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener noreferrer" data-whatsapp class="button"><svg class="icon !w-5 !h-5" aria-hidden="true"><use href="#wa"/></svg>Pedir turno por WhatsApp ↗</a>
+            <a href="tel:+543512250862" class="inline-block py-3 text-sm font-semibold underline underline-offset-4">Llamar al 0351 225-0862</a>
+          </div>
+          <p class="text-xs text-[#965167] mt-4">Se abrirá WhatsApp para consultar disponibilidad y coordinar tu turno.</p>
+        </div>
+        <div class="rounded-2xl bg-blush border border-[#EAC4D0] p-8">
+          <h3 class="font-display text-3xl">Horarios de atención</h3>
+          <dl class="mt-6 text-sm divide-y divide-[#EAC4D0]">
+            <div class="flex justify-between gap-4 py-3"><dt class="font-semibold">Lunes</dt><dd>09:00 a 20:30 hs.</dd></div>
+            <div class="flex justify-between gap-4 py-3"><dt class="font-semibold">Martes a jueves</dt><dd>09:00 a 18:00 hs.</dd></div>
+            <div class="flex justify-between gap-4 py-3"><dt class="font-semibold">Viernes</dt><dd>08:30 a 18:00 hs.</dd></div>
+          </dl>
+          <p class="inline-block mt-5 rounded-full bg-mint px-3 py-1 text-xs text-ink">Atención con turno previo</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="bg-[#FBFAF8] py-20 lg:py-24" aria-labelledby="contacto-title">
+      <div class="wrap">
+        <div class="text-center max-w-2xl mx-auto">
+          <p class="eyebrow">Contacto</p>
+          <h2 id="contacto-title" class="font-display text-4xl md:text-5xl mt-4">Sigamos en contacto.</h2>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-10">
+          <a href="https://api.whatsapp.com/send/?phone=5493512250862&amp;text=Hola%2C%20quisiera%20consultar%20por%20un%20turno&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener noreferrer" data-whatsapp class="block rounded-xl border border-stone-200 bg-white p-6 hover:border-rosebrand transition-colors"><span class="eyebrow">WhatsApp</span><span class="block mt-2 font-semibold break-words">0351 225-0862 ↗</span></a>
+          <a href="https://www.instagram.com/odontologiaocampo/" target="_blank" rel="noopener noreferrer"  class="block rounded-xl border border-stone-200 bg-white p-6 hover:border-rosebrand transition-colors"><span class="eyebrow">Instagram</span><span class="block mt-2 font-semibold break-words">@odontologiaocampo ↗</span></a>
+          <a href="https://www.facebook.com/326801464685154" target="_blank" rel="noopener noreferrer"  class="block rounded-xl border border-stone-200 bg-white p-6 hover:border-rosebrand transition-colors"><span class="eyebrow">Facebook</span><span class="block mt-2 font-semibold break-words">Odontología Ocampo ↗</span></a>
+          <a href="tel:+543512250862"   class="block rounded-xl border border-stone-200 bg-white p-6 hover:border-rosebrand transition-colors"><span class="eyebrow">Teléfono</span><span class="block mt-2 font-semibold break-words">Llamar ahora ↗</span></a>
+        </div>
+        <div id="ubicacion" class="mt-8 rounded-2xl border border-stone-200 overflow-hidden bg-white">
           <iframe title="Ubicación de Odontología Ocampo en Santa Rosa 922, Córdoba" src="https://maps.google.com/maps?q=Odontolog%C3%ADa%20Ocampo%2C%20Santa%20Rosa%20922%2C%20C%C3%B3rdoba%2C%20Argentina&amp;z=17&amp;output=embed" width="600" height="390" class="w-full h-[350px]" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-          <div class="p-6"><p class="font-semibold text-sm">Odontología Ocampo</p><p class="text-sm text-muted mt-2">Santa Rosa 922, Piso 9, X5000 Córdoba.</p><a href="https://www.google.com/maps/place/Odontolog%C3%ADa+Ocampo/@-31.4087941,-64.1951954,17z/" target="_blank" rel="noopener noreferrer" class="inline-block text-sm text-[#965167] mt-4 underline underline-offset-4">Cómo llegar ↗</a></div>
+          <div class="p-6"><p class="font-semibold text-sm">Odontología Ocampo</p><address class="not-italic text-sm text-muted mt-2">Santa Rosa 922, Piso 9, X5000 Córdoba.</address><a href="https://www.google.com/maps/place/Odontolog%C3%ADa+Ocampo/@-31.4087941,-64.1951954,17z/" target="_blank" rel="noopener noreferrer" class="inline-block py-1 text-sm text-[#965167] mt-3 underline underline-offset-4">Cómo llegar ↗</a></div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="bg-ink text-white pt-12 pb-24 sm:pb-10"><div class="wrap"><div class="grid sm:grid-cols-3 gap-10 pb-10 border-b border-white/15"><div><a href="#inicio" class="font-display text-4xl">Ocampo<span class="text-rosebrand">.</span></a><p class="text-xs tracking-widest uppercase mt-2 text-white/70">Odontología en Córdoba</p><p class="text-sm text-white/70 mt-4">Cuidamos lo que te hace sonreír.</p></div><div><h2 class="text-sm font-semibold mb-4">Conocenos</h2><div class="grid gap-3 text-sm text-white/70"><a href="#especialidades">Especialidades</a><a href="#sobre-mi">Sobre mí</a><a href="#ubicacion">Contacto y ubicación</a></div></div><div><h2 class="text-sm font-semibold mb-4">Sigamos en contacto</h2><!-- Reemplazar por los perfiles oficiales. No se enlazan cuentas de terceros. --><p class="text-sm text-white/70">Instagram · Perfil por confirmar</p><p class="text-sm text-white/70 mt-3">Facebook · Perfil por confirmar</p><a href="https://api.whatsapp.com/send/?phone=5493512250862&amp;text=Hola%2C%20quisiera%20consultar%20por%20un%20turno&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener noreferrer" data-whatsapp class="text-sm text-[#F3B8CA] inline-block mt-3">Consultas por WhatsApp ↗</a></div></div><div class="pt-6 text-xs text-white/60 space-y-3 leading-relaxed"><p>© <span id="year">2026</span> Odontología Ocampo · Dra. Jesi Ocampo · Especialista en Ortodoncia y Estética. Matrícula profesional: pendiente de informar.</p><p>La información de este sitio es orientativa y no reemplaza una consulta odontológica. Los tratamientos requieren evaluación profesional individual.</p><p>Privacidad: este sitio no incluye formularios ni analítica propia. Google Maps, Googleusercontent, Unsplash, Google Fonts, Tailwind CDN y WhatsApp son servicios externos con sus propias políticas de privacidad. No envíes información clínica sensible por canales no acordados con la profesional.</p></div></div></footer>
-  <a href="https://api.whatsapp.com/send/?phone=5493512250862&amp;text=Hola%2C%20quisiera%20consultar%20por%20un%20turno&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener noreferrer" data-whatsapp aria-label="Pedir turno por WhatsApp" class="fixed bottom-5 right-5 z-30 bg-mintaccent text-ink shadow-lg rounded-full p-4 border-4 border-white hover:bg-mint"><svg class="icon !w-7 !h-7" aria-hidden="true"><use href="#wa"/></svg></a>
+  <footer class="bg-ink text-white pt-12 pb-28"><div class="wrap"><div class="grid sm:grid-cols-3 gap-10 pb-10 border-b border-white/15"><div><a href="#inicio" class="font-display text-4xl">Ocampo<span class="text-rosebrand">.</span></a><p class="text-xs tracking-widest uppercase mt-2 text-white/70">Odontología en Córdoba</p><p class="text-sm text-white/70 mt-4">Cuidamos lo que te hace sonreír.</p></div><div><h2 class="text-sm font-semibold mb-4">Conocenos</h2><div class="grid gap-1 text-sm text-white/70"><a class="py-1" href="#especialidades">Especialidades</a><a class="py-1" href="#sobre-mi">Sobre mí</a><a class="py-1" href="#coberturas">Obras sociales</a><a class="py-1" href="#turnos">Turnos</a><a class="py-1" href="#contacto">Contacto</a></div></div><div><h2 class="text-sm font-semibold mb-4">Sigamos en contacto</h2><a href="https://www.instagram.com/odontologiaocampo/" target="_blank" rel="noopener noreferrer" class="block py-1 text-sm text-white/70 hover:text-white">Instagram ↗</a><a href="https://www.facebook.com/326801464685154" target="_blank" rel="noopener noreferrer" class="block py-1 text-sm text-white/70 hover:text-white">Facebook ↗</a><a href="https://api.whatsapp.com/send/?phone=5493512250862&amp;text=Hola%2C%20quisiera%20consultar%20por%20un%20turno&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener noreferrer" data-whatsapp class="text-sm text-[#F3B8CA] inline-block mt-3">Consultas por WhatsApp ↗</a></div></div><div class="pt-6 text-xs text-white/60 space-y-3 leading-relaxed"><p>© <span id="year">2026</span> Odontología Ocampo · Dra. Jesi Ocampo · Especialista en Ortodoncia y Estética. </p><p>La información de este sitio es orientativa y no reemplaza una consulta odontológica. Los tratamientos requieren evaluación profesional individual.</p><p>Privacidad: este sitio no incluye formularios ni analítica propia. Google Maps, Google Fonts, Instagram, Facebook y WhatsApp son servicios externos con sus propias políticas de privacidad. No envíes información clínica sensible por canales no acordados con la profesional.</p></div></div></footer>
+  <a href="https://api.whatsapp.com/send/?phone=5493512250862&amp;text=Hola%2C%20quisiera%20consultar%20por%20un%20turno&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener noreferrer" data-whatsapp aria-label="Pedir turno por WhatsApp" class="fixed bottom-5 right-5 z-30 inline-flex items-center gap-2 bg-mintaccent text-ink font-semibold shadow-lg rounded-full py-3 pl-4 pr-5 border-4 border-white hover:bg-mint"><svg class="icon !w-7 !h-7" aria-hidden="true"><use href="#wa"/></svg><span>Pedir turno</span></a>
 
+  <script src="assets/js/resenas-data.js"></script>
+  <script src="assets/js/resenas.js"></script>
   <script>
     // Los enlaces de contacto están definidos en HTML y funcionan sin JavaScript.
     const toggle = document.getElementById('menu-toggle');

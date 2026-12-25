@@ -1,0 +1,9 @@
+*.md
+prompt.txt
+src
+tools
+tailwind.config.js
+**/.DS_Store
+**/.gitkeep
+originales
+Claude outputs

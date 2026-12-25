@@ -1,44 +1,67 @@
 # Odontología Ocampo · Landing page
 
-Abrí `index.html` directamente en el navegador. No requiere instalación ni compilación. Necesita internet para Tailwind CDN, Google Fonts, fotos externas y Google Maps.
+Sitio estático (HTML + CSS compilado de Tailwind 3 + JavaScript sin framework), publicado en Vercel: https://odontologiaocampo.com.ar/
 
-## Información incorporada
+`index.html` se puede abrir directamente en el navegador. Las fuentes y el mapa necesitan internet.
 
-- Dra. Jesi Ocampo · Especialista en Ortodoncia y Estética.
-- Santa Rosa 922, Piso 9, X5000 Córdoba.
-- Teléfono: 0351 225-0862.
-- Lunes: 09:00–20:30; martes a jueves: 09:00–18:00; viernes: 08:30–18:00.
-- Los siete enlaces de WhatsApp usan directamente la URL proporcionada en `actualizacion.md`, incluso sin JavaScript.
-- Identidad rosa y blanco con detalles verde menta.
-- Las cinco fotografías proporcionadas están enlazadas desde Googleusercontent. No se encontraron imágenes locales para mover. Se verificó respuesta HTTP 200 y tipo image/jpeg para las cinco URLs al realizar la actualización.
-
-## Imágenes y carpetas
-
-Los comentarios de `index.html` indican las rutas locales futuras:
+## Estructura
 
 ```text
-assets/img/consultorio/hero.jpg
-assets/img/consultorio/profesional.jpg
-assets/img/consultorio/consultorio-1.jpg
-assets/img/consultorio/consultorio-2.jpg
-assets/img/tratamientos/jesi-ocampo.jpg
-assets/img/antes-despues/alineacion-antes.jpg
-assets/img/antes-despues/alineacion-despues.jpg
-assets/img/antes-despues/blanqueamiento-antes.jpg
-assets/img/antes-despues/blanqueamiento-despues.jpg
-assets/img/antes-despues/protesis-antes.jpg
-assets/img/antes-despues/protesis-despues.jpg
+index.html
+assets/css/styles.css          CSS generado (no editar a mano)
+assets/js/resenas-data.js      reseñas, promedio y total
+assets/js/resenas.js           componente de reseñas
+assets/img/                    fotos, ilustraciones y logos
+src/tailwind.css               estilos fuente
+tailwind.config.js             colores y tipografías
+tools/generar-ilustraciones.py ilustraciones (antes/después y consultorio)
+tools/importar-resenas.py      importa reseñas exportadas de Google
 ```
 
-Si se descargan las imágenes, actualizar `src` con sus rutas relativas. Las URLs de terceros pueden cambiar o dejar de estar disponibles.
+`.vercelignore` evita publicar notas internas, fuentes y herramientas.
 
-## Pendientes antes de publicar
+## Compilar el CSS
 
-- Incorporar matrícula profesional y perfiles oficiales de redes sociales; no fueron proporcionados.
-- Incorporar material autorizado de antes/después. Esta galería conserva imágenes ilustrativas de Unsplash y etiquetas de demostración: no representa resultados reales.
-- Incorporar tres reseñas verificadas de cinco estrellas con texto, autor y fuente. El archivo de actualización no incluye esos datos y la consulta al HTML público de Google Maps no permitió verificarlos. Se quitaron los testimonios ficticios y se agregó un botón a la ficha proporcionada, donde pueden consultarse las reseñas. No se inventaron citas ni calificaciones.
-- Revisar información clínica, privacidad y textos legales con la profesional.
+Necesario después de agregar o cambiar clases en `index.html` o `assets/js/`:
 
-Se verificaron estáticamente los enlaces internos, los siete CTA, las cinco URLs de imágenes reales y los textos alternativos. No se realizó una prueba visual automatizada en navegador.
+```bash
+npx -y tailwindcss@3.4.17 -i src/tailwind.css -o assets/css/styles.css --minify
+```
 
-Para producción conviene compilar Tailwind en lugar de usar el CDN de desarrollo. Esta entrega conserva el CDN solicitado.
+## Imágenes
+
+| Archivo | Contenido |
+|---|---|
+| `assets/img/consultorio/hero.jpg` | Foto real: la doctora en el consultorio |
+| `assets/img/consultorio/profesional.jpg` | Foto real: atendiendo (Sobre mí) |
+| `assets/img/tratamientos/jesi-ocampo.jpg` | Foto real: recibiendo a una paciente |
+| `assets/img/consultorio/consultorio-1.jpg`, `-2.jpg` | Ilustraciones; se pueden reemplazar por fotos reales con el mismo nombre |
+| `assets/img/antes-despues/*.svg` | Ilustraciones rotuladas; no son casos de pacientes |
+| `assets/img/coberturas/` | Logos de obras sociales y prepagas |
+
+Los archivos originales están en `originales/` (no se publican ni se suben a git).
+
+## Reseñas
+
+Se cargan a mano desde `assets/js/resenas-data.js`; no se actualizan solas. Hoy hay 5 de las 69 opiniones; el promedio (5,0) y el total corresponden al 25/12/2026.
+
+Para cargar todas, quien administra la ficha puede exportarlas con Google Takeout (Perfil de Empresa) y ejecutar:
+
+```bash
+python3 tools/importar-resenas.py 5.0 69 originales/takeout.zip
+```
+
+El importador se probó con un archivo de ejemplo, no con una exportación real.
+
+Para conectar una API, reemplazar `obtenerResenas()` en `assets/js/resenas.js`. Las credenciales nunca van en el frontend.
+
+## Obras sociales
+
+Sección `#coberturas` de `index.html`. Unimed, Jerárquicos Salud y Medifé figuran en texto porque falta el logo.
+
+## Pendientes
+
+- Logos de Unimed, Jerárquicos Salud y Medifé.
+- Confirmar IOSFA (reemplazado en 2026 por OSFA / OSFFESEG).
+- Matrícula profesional.
+- Reseñas restantes.
